@@ -3253,7 +3253,7 @@ function WMacLib:Window(Settings)
 
 					local dropdownFrameUIListLayout = Instance.new("UIListLayout")
 					dropdownFrameUIListLayout.Name = "DropdownFrameUIListLayout"
-					dropdownFrameUIListLayout.Padding = UDim.new(0, 7)
+					dropdownFrameUIListLayout.Padding = UDim.new(0, 10)
 					dropdownFrameUIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
 					dropdownFrameUIListLayout.Parent = dropdownFrame
 
